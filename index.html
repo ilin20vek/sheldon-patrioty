@@ -88,6 +88,14 @@ p{margin:0 0 14px}
 .foto img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid var(--kray)}
 
 /* Даты и программа (расписание Игоря TG 17347) */
+.kak__adres{margin:0 0 14px;font-size:17px;line-height:1.45}
+.kak__adres b{font:700 24px/1.2 "Cormorant","Times New Roman",serif;color:var(--zoloto)}
+.kak__puti{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px}
+.kak__puti li{padding:14px 16px;border:1px solid var(--kray);border-radius:14px;background:var(--fon2);line-height:1.45}
+.kak__puti a{color:var(--zoloto)}
+.kak__kartinka{display:block;margin:0 0 12px;border-radius:12px;overflow:hidden;border:1px solid var(--kray)}
+.kak__kartinka img{width:100%}
+.kak__prim{color:var(--tiho);font-size:14px;margin:0}
 .daty__vvod{color:var(--tiho);font-size:15px;margin-bottom:18px}
 .daty{display:grid;gap:12px}
 .data{padding:18px 18px 16px;border:1px solid var(--kray);border-radius:14px;background:var(--fon2)}
@@ -273,6 +281,18 @@ p{margin:0 0 14px}
       </div>
       <script>(function(){var t=new Date(),s=t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);document.querySelectorAll(".data[data-do]").forEach(function(e){if(e.getAttribute("data-do")<s)e.style.display="none";});})();</script>
     </div>
+  </section>
+
+  <section class="razdel" id="doroga">
+    <h2>Как добраться</h2>
+    <p class="kak__adres"><b>ВДНХ, проспект Мира, 119, стр.&nbsp;42</b><br>Павильон №&nbsp;42 - Центр национальных конных традиций</p>
+    <ul class="kak__puti">
+      <li><b>Пешком</b> - около 15&nbsp;минут от&nbsp;метро «Ботанический сад» (1-й&nbsp;выход), через КПП «1-й&nbsp;Лихоборский».</li>
+      <li><b>На машине</b> - пришлите <a href="https://t.me/AmboClub">@AmboClub</a> номер и&nbsp;марку заранее, нужен пропуск. Заезд с&nbsp;Сельскохозяйственной улицы через КПП «1-й&nbsp;Лихоборский».</li>
+    </ul>
+    <a class="kak__kartinka" href="i/doroga-peshkom.webp" target="_blank" rel="noopener"><img src="i/doroga-peshkom.webp" width="906" height="1280" alt="Как пройти от метро «Ботанический сад» к павильону 42" loading="lazy"></a>
+    <a class="kak__kartinka" href="i/doroga-shema.webp" target="_blank" rel="noopener"><img src="i/doroga-shema.webp" width="1275" height="1233" alt="Схема проезда к павильону 42" loading="lazy"></a>
+    <p class="kak__prim">Нажмите на картинку - откроется целиком.</p>
   </section>
 
   <section class="razdel">
